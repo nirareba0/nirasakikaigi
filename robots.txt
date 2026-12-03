@@ -1,0 +1,5 @@
+# robots.txt for 韮崎市100人カイギ
+User-agent: *
+Allow: /
+
+Sitemap: https://100kaigi.taido-design.jp/sitemap.xml
